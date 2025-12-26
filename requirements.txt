@@ -1,0 +1,8 @@
+streamlit
+pandas
+transformers
+torch
+beautifulsoup4
+requests
+wordcloud
+matplotlib
